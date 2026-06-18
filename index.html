@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HeyMomsi – LEH Pitch Material</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f5f5f7;
+      color: #1d1d1f;
+    }
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e0e0e0;
+      padding: 28px 40px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    header .logo-text {
+      font-size: 26px;
+      font-weight: 700;
+      color: #e0006e;
+      letter-spacing: -0.5px;
+    }
+    header .sub {
+      font-size: 14px;
+      color: #888;
+      margin-top: 2px;
+    }
+    .badge {
+      background: #e0006e;
+      color: white;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 20px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+    .intro {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 40px;
+      border: 1px solid #e8e8e8;
+    }
+    .intro h2 { font-size: 20px; margin-bottom: 8px; }
+    .intro p { color: #555; font-size: 15px; line-height: 1.6; }
+    .intro .tags { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; }
+    .tag {
+      background: #f0f0f0;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      color: #444;
+    }
+    section { margin-bottom: 48px; }
+    section h2 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #1d1d1f;
+    }
+    section .section-desc {
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 20px;
+    }
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-4 { grid-template-columns: repeat(4, 1fr); }
+    @media (max-width: 900px) {
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      border: 1px solid #e8e8e8;
+      overflow: hidden;
+      transition: box-shadow 0.2s;
+    }
+    .card:hover { box-shadow: 0 8px 32px rgba(0,0,0,0.10); }
+    .card img {
+      width: 100%;
+      display: block;
+      background: #f9f9f9;
+      object-fit: contain;
+      max-height: 340px;
+    }
+    .card-body {
+      padding: 14px 16px 16px;
+    }
+    .card-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .card-desc {
+      font-size: 12px;
+      color: #888;
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+    .btn-dl {
+      display: inline-block;
+      background: #e0006e;
+      color: white;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.15s;
+    }
+    .btn-dl:hover { background: #b8005a; }
+    .format-pills { display: flex; gap: 6px; margin-bottom: 12px; }
+    .pill {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 10px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+    .pill-boys { background: #e8f5e9; color: #2e7d32; }
+    .pill-girls { background: #fce4ec; color: #c62828; }
+    .pill-pos { background: #e3f2fd; color: #1565c0; }
+    .pill-lifestyle { background: #fff3e0; color: #e65100; }
+    .divider {
+      border: none;
+      border-top: 1px solid #e8e8e8;
+      margin: 40px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 28px;
+      font-size: 13px;
+      color: #aaa;
+    }
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+    .section-icon {
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="logo-text">Hey Momsi 💛</div>
+    <div class="sub">LEH Pitch Material – Exklusiv für EdelKids</div>
+  </div>
+  <span class="badge">Vertraulich</span>
+</header>
+
+<div class="container">
+
+  <div class="intro">
+    <h2>Willkommen zum HeyMomsi Pitch-Paket 👋</h2>
+    <p>Hier findest du alle Materialien für den Einzelhandels-Pitch – Produktmockups, Lifestyle-Fotos sowie POS-Display-Konzepte (Counter-Display & Floor-Display). Alle Dateien stehen zum direkten Download bereit.</p>
+    <div class="tags">
+      <span class="tag">📦 Sichersticker – 10 Tattoos/Pack</span>
+      <span class="tag">🦕 Boys-Variante (Grün)</span>
+      <span class="tag">🦄 Girls-Variante (Pink)</span>
+      <span class="tag">🇩🇪 Designed &amp; Developed in Germany</span>
+      <span class="tag">🏪 Counter-Display + Floor-Display</span>
+    </div>
+  </div>
+
+  <!-- PRODUKTMOCKUPS -->
+  <section>
+    <div class="section-header">
+      <span class="section-icon">📦</span>
+      <div>
+        <h2>Produktmockups</h2>
+        <div class="section-desc">Freigestellte Produktfotos in zwei Winkeln – ideal für Kataloge, Webshops und Präsentationen.</div>
+      </div>
+    </div>
+    <div class="grid grid-4">
+
+      <div class="card">
+        <img src="assets/produkt-boys-schraeg.png" alt="Boys – schräg" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-boys">Boys</span></div>
+          <div class="card-title">Produktfoto Boys – Schrägansicht</div>
+          <div class="card-desc">Motiv: T-Rex, Hai, Löwe, Adler, Wolf · Grüne Farbwelt</div>
+          <a class="btn-dl" href="assets/produkt-boys-schraeg.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/produkt-boys-frontal.png" alt="Boys – frontal" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-boys">Boys</span></div>
+          <div class="card-title">Produktfoto Boys – Frontalansicht</div>
+          <div class="card-desc">Motiv: T-Rex, Hai, Löwe, Adler, Wolf · Grüne Farbwelt</div>
+          <a class="btn-dl" href="assets/produkt-boys-frontal.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/produkt-girls-schraeg.png" alt="Girls – schräg" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-girls">Girls</span></div>
+          <div class="card-title">Produktfoto Girls – Schrägansicht</div>
+          <div class="card-desc">Motiv: Einhorn, Delfin, Katze, Hund, Lama · Pink/Lila</div>
+          <a class="btn-dl" href="assets/produkt-girls-schraeg.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/produkt-girls-frontal.png" alt="Girls – frontal" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-girls">Girls</span></div>
+          <div class="card-title">Produktfoto Girls – Frontalansicht</div>
+          <div class="card-desc">Motiv: Einhorn, Delfin, Katze, Hund, Lama · Pink/Lila</div>
+          <a class="btn-dl" href="assets/produkt-girls-frontal.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/produkt-boys-schraeg-2.png" alt="Boys – schräg 2" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-boys">Boys</span></div>
+          <div class="card-title">Produktfoto Boys – Variante 2</div>
+          <div class="card-desc">Alternative Aufnahme · Studiohintergrund</div>
+          <a class="btn-dl" href="assets/produkt-boys-schraeg-2.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/produkt-boys-frontal-2.png" alt="Boys – frontal 2" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-boys">Boys</span></div>
+          <div class="card-title">Produktfoto Boys – Variante 2 frontal</div>
+          <div class="card-desc">Alternative Aufnahme · Studiohintergrund</div>
+          <a class="btn-dl" href="assets/produkt-boys-frontal-2.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/produkt-girls-schraeg-2.png" alt="Girls – schräg 2" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-girls">Girls</span></div>
+          <div class="card-title">Produktfoto Girls – Variante 2</div>
+          <div class="card-desc">Alternative Aufnahme · Studiohintergrund</div>
+          <a class="btn-dl" href="assets/produkt-girls-schraeg-2.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/haenge-mockup-girls.png" alt="Hänge-Mockup" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-girls">Girls</span></div>
+          <div class="card-title">Hänge-Mockup – Türklinke</div>
+          <div class="card-desc">Realistische Präsentation: Hängekarte an Türklinke</div>
+          <a class="btn-dl" href="assets/haenge-mockup-girls.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- LIFESTYLE A4 -->
+  <section>
+    <div class="section-header">
+      <span class="section-icon">📸</span>
+      <div>
+        <h2>Lifestyle-Fotos – Format A4</h2>
+        <div class="section-desc">Kinder zeigen den Sichersticker im echten Einsatz. Ideal für Flyer, Broschüren und Großformatdruck.</div>
+      </div>
+    </div>
+    <div class="grid grid-4">
+
+      <div class="card">
+        <img src="assets/a4-lifestyle-boy.png" alt="Lifestyle Boy A4" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-boys">Boys</span><span class="pill pill-lifestyle">A4</span></div>
+          <div class="card-title">Lifestyle Boy – A4, Motiv 1</div>
+          <div class="card-desc">Kind mit Sichersticker · Strand/Outdoor-Setting</div>
+          <a class="btn-dl" href="assets/a4-lifestyle-boy.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/a4-lifestyle-girl.png" alt="Lifestyle Girl A4" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-girls">Girls</span><span class="pill pill-lifestyle">A4</span></div>
+          <div class="card-title">Lifestyle Girl – A4, Motiv 1</div>
+          <div class="card-desc">Kind mit Sichersticker · Outdoor-Setting</div>
+          <a class="btn-dl" href="assets/a4-lifestyle-girl.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/a4-lifestyle-boy-2.png" alt="Lifestyle Boy A4 – 2" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-boys">Boys</span><span class="pill pill-lifestyle">A4</span></div>
+          <div class="card-title">Lifestyle Boy – A4, Motiv 2</div>
+          <div class="card-desc">Alternativmotiv · Outdoor-Setting</div>
+          <a class="btn-dl" href="assets/a4-lifestyle-boy-2.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/a4-lifestyle-girl-2.png" alt="Lifestyle Girl A4 – 2" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-girls">Girls</span><span class="pill pill-lifestyle">A4</span></div>
+          <div class="card-title">Lifestyle Girl – A4, Motiv 2</div>
+          <div class="card-desc">Alternativmotiv · Outdoor-Setting</div>
+          <a class="btn-dl" href="assets/a4-lifestyle-girl-2.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- LIFESTYLE QUADRATISCH -->
+  <section>
+    <div class="section-header">
+      <span class="section-icon">📸</span>
+      <div>
+        <h2>Lifestyle-Fotos – Quadratisch</h2>
+        <div class="section-desc">Gleiche Motive im quadratischen Format – ideal für Social Media und digitale Kanäle.</div>
+      </div>
+    </div>
+    <div class="grid grid-4">
+
+      <div class="card">
+        <img src="assets/sq-lifestyle-boy.png" alt="Lifestyle Boy quadratisch" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-boys">Boys</span><span class="pill pill-lifestyle">1:1</span></div>
+          <div class="card-title">Lifestyle Boy – Quadrat, Motiv 1</div>
+          <div class="card-desc">Social-Media-Format · Outdoor-Setting</div>
+          <a class="btn-dl" href="assets/sq-lifestyle-boy.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/sq-lifestyle-girl.png" alt="Lifestyle Girl quadratisch" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-girls">Girls</span><span class="pill pill-lifestyle">1:1</span></div>
+          <div class="card-title">Lifestyle Girl – Quadrat, Motiv 1</div>
+          <div class="card-desc">Social-Media-Format · Outdoor-Setting</div>
+          <a class="btn-dl" href="assets/sq-lifestyle-girl.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/sq-lifestyle-boy-2.png" alt="Lifestyle Boy quadratisch 2" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-boys">Boys</span><span class="pill pill-lifestyle">1:1</span></div>
+          <div class="card-title">Lifestyle Boy – Quadrat, Motiv 2</div>
+          <div class="card-desc">Alternativmotiv · Social-Media-Format</div>
+          <a class="btn-dl" href="assets/sq-lifestyle-boy-2.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/sq-lifestyle-girl-2.png" alt="Lifestyle Girl quadratisch 2" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-girls">Girls</span><span class="pill pill-lifestyle">1:1</span></div>
+          <div class="card-title">Lifestyle Girl – Quadrat, Motiv 2</div>
+          <div class="card-desc">Alternativmotiv · Social-Media-Format</div>
+          <a class="btn-dl" href="assets/sq-lifestyle-girl-2.png" download>⬇ Download</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- POS DISPLAYS -->
+  <section>
+    <div class="section-header">
+      <span class="section-icon">🏪</span>
+      <div>
+        <h2>POS-Display-Konzepte</h2>
+        <div class="section-desc">Visualisierungen für den stationären Einzelhandel – Counter-Display und Bodenaufsteller in realistischen Umgebungen. In A4 und quadratischem Format verfügbar.</div>
+      </div>
+    </div>
+    <div class="grid grid-3">
+
+      <div class="card">
+        <img src="assets/a4-counter-display-kasse.png" alt="Counter-Display Kasse A4" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-pos">Counter-Display</span><span class="pill pill-lifestyle">A4</span></div>
+          <div class="card-title">Counter-Display – Kassenbereich</div>
+          <div class="card-desc">An Trennscheibe montiert · Boys + Girls · Supermarkt/Drogerie-Setting · 2 Fächer</div>
+          <a class="btn-dl" href="assets/a4-counter-display-kasse.png" download>⬇ Download A4</a>&nbsp;
+          <a class="btn-dl" href="assets/sq-counter-display-kasse.png" download style="background:#555;">⬇ Quadrat</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/a4-counter-display-theke.png" alt="Counter-Display Theke A4" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-pos">Counter-Display</span><span class="pill pill-lifestyle">A4</span></div>
+          <div class="card-title">Counter-Display – Thekenaufsteller</div>
+          <div class="card-desc">Frei stehend · Boys + Girls · Apotheke/Premium-Setting · 2 Fächer</div>
+          <a class="btn-dl" href="assets/a4-counter-display-theke.png" download>⬇ Download A4</a>&nbsp;
+          <a class="btn-dl" href="assets/sq-counter-display-theke.png" download style="background:#555;">⬇ Quadrat</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/a4-floor-display.png" alt="Floor-Display A4" loading="lazy">
+        <div class="card-body">
+          <div class="format-pills"><span class="pill pill-pos">Floor-Display</span><span class="pill pill-lifestyle">A4</span></div>
+          <div class="card-title">Floor-Display – Bodenaufsteller</div>
+          <div class="card-desc">Hohe Stele · Boys + Girls abwechselnd · 4 Fächer · Drogerie-Gang-Setting</div>
+          <a class="btn-dl" href="assets/a4-floor-display.png" download>⬇ Download A4</a>&nbsp;
+          <a class="btn-dl" href="assets/sq-floor-display.png" download style="background:#555;">⬇ Quadrat</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  HeyMomsi – Sichersticker für Kinder &nbsp;·&nbsp; Vertrauliche Pitch-Unterlagen &nbsp;·&nbsp; Nur für EdelKids bestimmt
+</footer>
+
+</body>
+</html>
